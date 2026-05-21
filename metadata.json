@@ -1,0 +1,6 @@
+{
+  "name": "LinkUp Platform",
+  "description": "An advanced social messaging, group chat, and real-time multiplayer gaming hub with end-to-end encryption, clans, status feeds, and rank scores.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
